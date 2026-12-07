@@ -1,0 +1,6 @@
+{
+  "name": "ASTRONEX AI",
+  "description": "Your Gateway to the Universe. Explore the Solar System, historic space missions, interactive astronomy quizzes, and a built-in 160+ Q&A space knowledge chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
